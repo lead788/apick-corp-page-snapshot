@@ -1,0 +1,25 @@
+{
+  "name": "apick-corp-page-snapshot",
+  "version": "1.0.0",
+  "description": "링크드인 회사 정보 스냅샷 — 회사 페이지 URL 로 회사명·직원 수·업종·소개를 모아 영업·투자 리서치 표로 만듭니다.",
+  "type": "module",
+  "license": "MIT",
+  "bin": {
+    "corp-page-snapshot": "bin/corp-page-snapshot.mjs"
+  },
+  "scripts": {
+    "test": "node --test",
+    "start": "node bin/corp-page-snapshot.mjs"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "keywords": [
+    "apick",
+    "korean-api",
+    "linkedin",
+    "company"
+  ],
+  "author": "APICK",
+  "homepage": "https://apick.app"
+}

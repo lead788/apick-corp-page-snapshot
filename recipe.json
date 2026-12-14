@@ -1,0 +1,68 @@
+{
+  "id": "apick-corp-page-snapshot",
+  "bin": "corp-page-snapshot",
+  "title": "링크드인 회사 정보 스냅샷",
+  "description": "회사 페이지 URL 로 회사명·직원 수·업종·소개를 모아 영업·투자 리서치 표로 만듭니다.",
+  "usage": "<파일.txt|값...>",
+  "input": {
+    "type": "lines",
+    "normalize": "url"
+  },
+  "options": [],
+  "steps": [
+    {
+      "id": "main",
+      "endpoint": "/rest/linkedin_company",
+      "params": {
+        "url": "{input}"
+      }
+    }
+  ],
+  "columns": [
+    {
+      "name": "회사",
+      "path": [
+        "name",
+        "company_name"
+      ]
+    },
+    {
+      "name": "업종",
+      "path": [
+        "industry"
+      ]
+    },
+    {
+      "name": "직원 수",
+      "path": [
+        "employees",
+        "employee_count"
+      ],
+      "fmt": "num"
+    },
+    {
+      "name": "본사",
+      "path": [
+        "headquarters",
+        "location"
+      ]
+    },
+    {
+      "name": "소개",
+      "path": [
+        "description",
+        "about"
+      ],
+      "fmt": "cut:80"
+    }
+  ],
+  "watch": {
+    "key": [
+      "회사"
+    ],
+    "fields": [
+      "직원 수"
+    ],
+    "markFirstRun": true
+  }
+}

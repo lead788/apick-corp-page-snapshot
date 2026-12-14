@@ -1,0 +1,40 @@
+{
+  "sampleKind": "lines",
+  "sampleFile": "sample.txt",
+  "sampleValues": [
+    "https://www.linkedin.com/company/example"
+  ],
+  "sampleOptions": {},
+  "mock": {
+    "/rest/linkedin_company": {
+      "name": "예시주식회사",
+      "industry": "소프트웨어",
+      "employees": 120,
+      "headquarters": "서울",
+      "description": "업무 자동화 솔루션",
+      "cost": 30
+    }
+  },
+  "expect": {
+    "회사": "예시주식회사",
+    "직원 수": 120
+  },
+  "expectedRows": [
+    {
+      "입력값": "https://www.linkedin.com/company/example",
+      "회사": "예시주식회사",
+      "업종": "소프트웨어",
+      "직원 수": 120,
+      "본사": "서울",
+      "소개": "업무 자동화 솔루션",
+      "처리상태": "완료",
+      "변동": "신규"
+    }
+  ],
+  "expectedEndpoints": [
+    "/rest/linkedin_company"
+  ],
+  "expectedFirstParams": {
+    "url": "https://www.linkedin.com/company/example"
+  }
+}
