@@ -29,14 +29,16 @@
     {
       "name": "업종",
       "path": [
-        "industry"
+        "industry",
+        "industries"
       ]
     },
     {
       "name": "직원 수",
       "path": [
         "employees",
-        "employee_count"
+        "employee_count",
+        "employees_on_linkedin"
       ],
       "fmt": "num"
     },
